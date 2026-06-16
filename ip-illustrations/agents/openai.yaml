@@ -1,0 +1,8 @@
+# [INPUT]: 依赖 SKILL.md 的触发定位与用户可见默认调用句。
+# [OUTPUT]: 对外提供 Codex UI 展示 metadata。
+# [POS]: agents 模块的唯一配置文件，不承载工作流规则。
+# [PROTOCOL]: 变更时更新此头部，然后检查 CLAUDE.md
+interface:
+  display_name: "IP 插画骨架"
+  short_description: "从参考图提炼稳定风格，生成统一角色感的 IP 插画"
+  default_prompt: "Use $ip-illustrations 根据这些参考图和主题，生成统一 IP 插画风格卡、shot list 和提示词。"
